@@ -1,0 +1,11 @@
+name: MinecraftDiscordSync
+version: 1.0.0
+description: A simple plugin to sync Minecraft server events with Discord
+author: arda.morkoc
+website: https://floudox.com
+main: arda.morkoc.MinecraftDiscordSync
+api-version: 1.13
+softdepend: []
+
+# Supports Minecraft 1.8 to latest
+# Compatible with Spigot, Paper, and other Bukkit-based servers

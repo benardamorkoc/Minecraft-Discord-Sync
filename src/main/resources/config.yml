@@ -1,0 +1,52 @@
+# MinecraftDiscordSync Configuration File
+# Discord Webhook Configuration
+discord:
+  # Main webhook URL (fallback for all features if specific webhooks are not set)
+  webhook-url: "https://discord.com/api/webhooks/YOUR_MAIN_WEBHOOK_URL_HERE"
+
+  # Specific webhooks for different features (optional)
+  # If any of these are empty, the main webhook-url will be used as fallback
+  webhooks:
+    # Webhook for chat messages
+    chat: ""
+
+    # Webhook for player join/leave messages
+    join-leave: ""
+
+    # Webhook for server start/stop messages
+    server-status: ""
+
+# Feature toggles
+features:
+  # Enable/disable chat synchronization from Minecraft to Discord
+  chat-sync: true
+
+  # Enable/disable join/leave message notifications
+  join-leave-messages: true
+
+  # Enable/disable server start/stop notifications
+  server-status: true
+
+# Message formats - Use {placeholders} for dynamic content
+# Available placeholders:
+# {player} - Player name
+# {displayname} - Player display name (with colors)
+# {message} - Chat message content
+# {server} - Server name
+# {players} - Current online players
+# {max_players} - Maximum server slots
+messages:
+  # Chat message format sent to Discord
+  chat-format: "**{player}**: {message}"
+
+  # Player join notification format
+  join-format: "✅ **{player}** joined the server! ({players}/{max_players})"
+
+  # Player leave notification format
+  leave-format: "❌ **{player}** left the server! ({players}/{max_players})"
+
+  # Server startup notification
+  server-start: "🟢 **{server}** server is now **ONLINE**! ({players}/{max_players})"
+
+  # Server shutdown notification
+  server-stop: "🔴 **{server}** server is now **OFFLINE**!"
